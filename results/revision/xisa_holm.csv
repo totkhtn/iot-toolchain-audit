@@ -1,0 +1,37 @@
+scope,model,isa,delta,p,p_holm
+model x ISA (30 tests),HGT-AT,ARM,-0.0023,0.322265625,1.0
+model x ISA (30 tests),HGT-AT,MIPS,-0.0118,0.083984375,1.0
+model x ISA (30 tests),HGT-AT,PowerPC,-0.0007,0.76953125,1.0
+model x ISA (30 tests),HGT-AT,x64,0.0042,0.1328125,1.0
+model x ISA (30 tests),HGT-AT,x86,-0.0009,0.76953125,1.0
+model x ISA (30 tests),LightGBM,ARM,-0.0014,0.556640625,1.0
+model x ISA (30 tests),LightGBM,MIPS,0.0058,0.048828125,1.0
+model x ISA (30 tests),LightGBM,PowerPC,0.021,0.009765625,0.2734
+model x ISA (30 tests),LightGBM,x64,0.0625,0.01953125,0.5273
+model x ISA (30 tests),LightGBM,x86,-0.0193,0.048828125,1.0
+model x ISA (30 tests),LightGBM-monotone,ARM,0.0106,0.375,1.0
+model x ISA (30 tests),LightGBM-monotone,MIPS,0.0038,0.375,1.0
+model x ISA (30 tests),LightGBM-monotone,PowerPC,0.0127,0.01953125,0.5273
+model x ISA (30 tests),LightGBM-monotone,x64,0.121,0.001953125,0.0586
+model x ISA (30 tests),LightGBM-monotone,x86,0.022,0.431640625,1.0
+model x ISA (30 tests),MHEN-O (opcode signature),ARM,0.0043,0.6953125,1.0
+model x ISA (30 tests),MHEN-O (opcode signature),MIPS,-0.0351,0.431640625,1.0
+model x ISA (30 tests),MHEN-O (opcode signature),PowerPC,0.0611,0.130859375,1.0
+model x ISA (30 tests),MHEN-O (opcode signature),x64,-0.0124,0.845703125,1.0
+model x ISA (30 tests),MHEN-O (opcode signature),x86,-0.0278,0.001953125,0.0586
+model x ISA (30 tests),MHEN-S (proposed),ARM,0.005,0.048828125,1.0
+model x ISA (30 tests),MHEN-S (proposed),MIPS,0.0217,0.431640625,1.0
+model x ISA (30 tests),MHEN-S (proposed),PowerPC,0.0226,1.0,1.0
+model x ISA (30 tests),MHEN-S (proposed),x64,-0.0123,0.375,1.0
+model x ISA (30 tests),MHEN-S (proposed),x86,-0.0329,0.048828125,1.0
+model x ISA (30 tests),MLP-flat-AT,ARM,-0.0061,0.431640625,1.0
+model x ISA (30 tests),MLP-flat-AT,MIPS,-0.0031,0.4921875,1.0
+model x ISA (30 tests),MLP-flat-AT,PowerPC,-0.0061,0.083984375,1.0
+model x ISA (30 tests),MLP-flat-AT,x64,-0.0364,0.6953125,1.0
+model x ISA (30 tests),MLP-flat-AT,x86,-0.0075,0.556640625,1.0
+pooled over 5 ISAs (6 tests),HGT-AT,all,-0.0023,0.601,1.0
+pooled over 5 ISAs (6 tests),LightGBM,all,0.0137,0.0631,0.2524
+pooled over 5 ISAs (6 tests),LightGBM-monotone,all,0.034,0.000191,0.0011
+pooled over 5 ISAs (6 tests),MHEN-O (opcode signature),all,-0.002,0.409,1.0
+pooled over 5 ISAs (6 tests),MHEN-S (proposed),all,0.0008,0.813,1.0
+pooled over 5 ISAs (6 tests),MLP-flat-AT,all,-0.0118,0.0325,0.1625

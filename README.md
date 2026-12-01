@@ -34,6 +34,11 @@ results/
   masks/                  RQ3, masks (a)-(c): detection per seed (libsym_results.csv) and summary
   library_aware/          RQ3, library-aware HIN within distribution: detection per seed and summary
   cross_isa/              RQ3, leave one ISA out: predictions (npz) of both runs and summaries
+  revision/               additional analyses of the revised manuscript (per family, sensitivity of the library
+                          database, confidence intervals, Holm correction, training time)
+  reviewer_c/             analyses of the second revision (localization diagnostics, sensitivity to K, excluded
+                          functions per ISA, database precision and cost, standard deviations) and the manual
+                          validation sample (manual_validation/)
 scripts/setup_workdir.py  builds the working folder workdir/ from data/ and the release assets
 docs/                     FILE_MAP.md (scripts, outputs and column names), TRAINING.md (GPU runs)
 ```
@@ -77,6 +82,11 @@ python3 code/16_aggregate_libaware.py --unfiltered results/library_aware/libawar
 python3 code/17_aggregate_xisa.py --unfiltered results/cross_isa/predictions/unfiltered \
    --filtered results/cross_isa/predictions/filtered --out out/xisa
 python3 code/19_aggregate_audit_xisa.py --a-dir workdir/A_xisa --out out/xisa
+# Additional analyses of the revised manuscript (results/revision/)
+python3 code/21_revision_analyses.py --out out/revision
+# Analyses of the second revision (results/reviewer_c/) and the manual validation sample
+python3 code/22_reviewer_c_analyses.py --out out/reviewer_c
+python3 code/23_manual_validation_sample.py sample --n 100 --out out/manual_validation
 ```
 
 Each command above reproduces the corresponding released file; all reported values are identical, and a few cells of

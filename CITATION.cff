@@ -11,6 +11,8 @@ authors:
   - family-names: Luong
     given-names: The-Dung
 year: 2026
+version: "1.2.0"
+date-released: "2026-12-01"
 license: MIT
 doi: "10.5281/zenodo.24150593"
 repository-code: "https://github.com/totkhtn/iot-toolchain-audit"

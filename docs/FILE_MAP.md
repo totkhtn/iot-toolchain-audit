@@ -14,6 +14,9 @@
 | `09_aggregate_libsym.py`, `16_aggregate_libaware.py`, `13_compare_libaware.py` | RQ3 | aggregation over seeds, exact Wilcoxon tests |
 | `17_aggregate_xisa.py`, `19_aggregate_audit_xisa.py` | RQ3, leave one ISA out | detection from predictions, localization |
 | `20_rq1_grouped.py` | RQ1 | evidence shares, ranking, top functions |
+| `21_revision_analyses.py` | revision | evidence shares per family, library database with 2020-only names, AUC/Hit@5 of the library-aware settings, confidence intervals of the detection changes, Holm correction, training time |
+| `22_reviewer_c_analyses.py` | second revision | why the attribution does not localize payload (alternative function scores), evidence shares for K = 1 / 8 / all signatures, functions without a symbol per ISA, precision of the library database including author functions, measured cost of building and querying the database, standard deviations and confidence intervals of Tables 6–8, automatic consistency check of the author role |
+| `23_manual_validation_sample.py` | second revision | stratified sample of 400 functions for the manual validation of the roles (`sample`) and its evaluation: precision per role and Cohen's kappa (`evaluate`) |
 
 ## Outputs of `02_localize_functions.py` (one folder per run)
 

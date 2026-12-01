@@ -1,0 +1,19 @@
+run,model,n_seeds,mean_fit_time_s
+masks,MHEN-S (proposed),10,180.5
+masks,MHEN-S (proposed) + lib-suppress,10,164.0
+masks,MHEN-S (proposed) + lib-suppress(symtab),10,155.1
+masks,MHEN-S (proposed) + lib-suppress(symtab+benign),10,149.5
+unfiltered,Meta-RF (shortcut probe),10,3.1
+unfiltered,LightGBM,10,17.4
+unfiltered,LightGBM-monotone,10,178.8
+unfiltered,MLP-flat-AT,10,20.9
+unfiltered,HGT-AT,10,240.7
+unfiltered,MHEN-O (opcode signature),10,165.6
+unfiltered,MHEN-S (proposed),10,143.7
+library-aware,Meta-RF (shortcut probe),10,3.1
+library-aware,LightGBM,10,23.3
+library-aware,LightGBM-monotone,10,199.9
+library-aware,MLP-flat-AT,10,22.2
+library-aware,HGT-AT,10,262.7
+library-aware,MHEN-O (opcode signature),10,156.4
+library-aware,MHEN-S (proposed),10,140.9
